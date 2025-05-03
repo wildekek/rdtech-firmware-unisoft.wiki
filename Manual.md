@@ -6,12 +6,12 @@ with Custom Firmware by UniSoft
 
 
 
-Primary Author: Sunkmail (Scott Mitten)
-Contributing Authors: Dougg (Doug G.)
-bateau020
+* Primary Author: Sunkmail (Scott Mitten)
+* Contributing Authors: Dougg (Doug G.) and bateau020
 
 A **big thanks** to **UniSoft** for both writing the firmware and technical assistance in creating this document.
 This document is user created and definitely has errors and omissions.
 **Use with Caution.**
-For any correction or additions to this document, contact [Sunkmail](mailto:sunkmail+RD60xx@gmail.com) by the link provided,
-or through the [associated forum thread](https://www.eevblog.com/forum/testgear/custom-firmware-reference-document-for-riden-rd60xx-power-supplies/) on EEVBlog.com.
+
+_For any correction or additions to this document, contact [Sunkmail](mailto:sunkmail+RD60xx@gmail.com) by the link provided,_
+_or through the [associated forum thread](https://www.eevblog.com/forum/testgear/custom-firmware-reference-document-for-riden-rd60xx-power-supplies/) on EEVBlog.com._
